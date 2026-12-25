@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools>=77.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "sphinxcontrib-extdevhelper-kasane"
 description = "襲 - Provide dynamic inheritance shortcuts to make Sphinx extension development easier"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "MIT License" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "nikkie", email = "takuyafjp+develop@gmail.com" }]
 keywords = ["Sphinx extension", "helper"]
 classifiers = [
